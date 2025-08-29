@@ -1,0 +1,6 @@
+[
+    {"name": "banan", "price": 20000},
+    {"name": "mandarin", "price": 30000},
+    {"name": "olma", "price": 15000},
+    {"name": "behi", "price": ""}
+]
